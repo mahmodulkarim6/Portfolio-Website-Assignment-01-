@@ -12,7 +12,7 @@ nav a{
     text-decoration:none;
     color:#000000;
     font-weight:bold;
-    font-size:larger;
+    font-size:x-large;
 }
 nav ul{
     display:flex;
@@ -25,7 +25,7 @@ button{
     background-color: #1d4ed8;
     color: #ffffff;
     border: none;
-    padding: 10px 20px;
+    padding: 15px 20px;
     border-radius:10px;
     cursor:pointer;
     margin-right: 50px;
@@ -105,16 +105,15 @@ margin-left: 60px;
 
 .pricing-container{
     display: grid;
-    grid-template-columns: repeat(3, 320px);
-    justify-content: center;
-    gap: 20px;
+    grid-template-columns:repeat(3,320px);
+    justify-content:center;
+    gap:20px;
 }
-
 .pricing-card{
     display: flex;
     flex-direction: column;
-    padding: 30px;
-    border: 1px solid #d1d5db;
+    padding:30px;
+    border:1px solid #d1d5db;
     border-radius: 15px;
 }
 
@@ -124,27 +123,27 @@ margin-left: 60px;
 }
 
 .featured{
-    background-color: #222b3f;
+    background-color: #8396c0;
     color: white;
-    margin-top: 20px;
+    margin-top:20px;
 }
 
 .pricing h2{
     text-align: center;
-    font-size: 42px;
+    font-size:42px;
     margin-bottom: 15px;
 }
 
 .pricing p{
     text-align: center;
-    color: rgb(83, 81, 81);
+    color: rgb(83,81,81);
     margin-bottom: 60px;
     font-size: 18px;
 }
 
 .pricing-card button{
     width: 100%;
-    padding: 15px;
+    padding:15px;
     border: 1px solid #2563eb;
     background-color: white;
     color: #2563eb;
@@ -160,40 +159,165 @@ margin-left: 60px;
 .featured button{
     background-color: #2563eb;
     color: white;
-    border: none;
+    border:none;
 }
 
 .pricing-card hr{
     width: 90%;
-    margin: 20px auto;
-    border: none;
+    margin:20px auto;
+    border:none;
     border-top: 1px solid #d1d5db;
 }
 
 .pricing-card p{
-    text-align: left;
+    text-align:left;
 }
-
 .pricing-card h3{
-    margin-bottom: 8px;
+    margin-bottom:8px;
 }
-
 .pricing-card h1{
-    margin: 0;
+    margin:0;
+}
+.pricing-card p{
+    margin-top:5px;
+    margin-bottom:15px;
+}
+.pricing-card ul{
+    padding-left:20px;
+    margin:20px;
+}
+.pricing-card li{
+    margin-bottom:12px;
+    line-height:1.6;
+    color: #070707;
 }
 
-.pricing-card p{
-    margin-top: 5px;
+
+
+
+/* ==============================
+Hackathon Section
+================================= */
+
+.hackathon{
+    background-color:#e9f1f8;
+    padding: 100px 80px;
+    text-align: center;
+}
+
+.hackathon h2{
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+.hackathon-subtitle{
+    max-width: 750px;
+    margin:0 auto 60px;
+    font-size: 18px;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+.hackathon-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.hackathon-card{
+    background: #ffffff;
+    border: 1px solid hsl(216, 12%, 84%);
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.hackathon-card:hover{
+    transform:translateY(-8px);
+    border-color: #2563eb;
+}
+
+.hackathon-card h3{
+    font-size: 24px;
     margin-bottom: 15px;
 }
 
-.pricing-card ul{
-    padding-left: 20px;
-    margin: 20px 0;
+.hackathon-card p{
+    color: #6b7280;
+    line-height: 1.6;
 }
 
-.pricing-card li{
-    margin-bottom: 12px;
-    line-height: 1.6;
-    color: #070707;
+.hackathon button{
+    background:#2563eb;
+    color:white;
+    border: none;
+    padding: 16px 36px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hackathon button:hover{
+    background: #1d4ed8;
+}
+
+
+
+
+
+footer{
+    background-color: #0f172a;
+    padding:20px 80px 20px;
+}
+.footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.footer img{
+    width:160px;
+}
+.social-icons{
+    display:flex;
+    gap:35px;
+}
+.social-icons a{
+    text-decoration:none;
+    color: white;
+    font-size:30px;
+    transition:0.3s;
+}
+.social-icons a:hover{
+    color: #2563eb;
+}
+footer hr{
+    margin:35px 0 20px;
+    border: none;
+    border-top: 1px solid #334155;
+}
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+footer p{
+    text-align:left;
+    color: #cbd5e1;
+    font-size:16px;
+    margin-top:auto;
+}
+.footer-links{
+    gap:40px;
+    text-align:right;
+    display:flex;
+    column-gap:40px;
+}
+.footer-links a{
+    text-decoration:none;
+    color: #cbd5e1;
+    font-size:16px;
+    margin-top:auto;
 }
